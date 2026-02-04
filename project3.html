@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project 3 - Coastal Moods</title>
+
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/4275/4275497.png">
+
+  <style>
+    :root{
+      --accent-1:#6C63FF;
+      --accent-2:#00C8FF;
+      --bg1:#fdfbfb;
+      --bg2:#ebedee;
+      --radius:14px;
+      --container-padding:20px;
+    }
+    body{
+      font-family: Inter, system-ui, Arial, sans-serif;
+      margin:0;
+      padding:0;
+      background: linear-gradient(135deg,var(--bg1),var(--bg2));
+      color:#0f1724;
+      line-height:1.5;
+    }
+    a{text-decoration:none; color:var(--accent-1);}
+    header{
+      background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600');
+      background-size:cover;
+      background-position:center;
+      min-height:50vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+    }
+    header h1{font-size:36px;}
+    .container{max-width:900px; margin:20px auto; padding:var(--container-padding);}
+    .gallery{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px;}
+    .gallery img{width:100%; border-radius:12px; object-fit:cover;}
+    footer{padding:20px;text-align:center; margin-top:20px;}
+    .back-link{display:inline-block; margin-top:20px; padding:10px 15px; border-radius:8px; background:linear-gradient(90deg,var(--accent-1),var(--accent-2)); color:white;}
+  </style>
+</head>
+<body>
+
+  <header style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600');">
+    <h1>Coastal Moods</h1>
+  </header>
+
+  <div class="container">
+    <h2>Overview</h2>
+    <p>Experience the serene beauty of coastal landscapes. From golden beaches to rugged cliffs, perfect for relaxation, photography, and water activities.</p>
+
+    <h2>Key Locations</h2>
+    <ul>
+      <li>Goa – Baga Beach, Palolem Beach</li>
+      <li>Kerala – Varkala, Kovalam</li>
+      <li>Andaman & Nicobar – Radhanagar Beach, Havelock Island</li>
+    </ul>
+
+    <h2>Best Time to Visit</h2>
+    <p>November to March offers pleasant weather, calm seas, and clear skies ideal for sightseeing and water sports.</p>
+
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800" alt="Coast 1">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn4V2jo0OueplkBsJbASj-5M9WJHDceYWZEQ&s" alt="Coast 2">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJUQHhOtZF-w0GyCG_4tm2bPclYYOFfng4KQ&s" alt="Coast 3">
+    </div>
+
+    <a href="ai.html#portfolio" class="back-link">← Back to Portfolio</a>
+  </div>
+
+  <footer>
+    &copy; 2025 NatureVibes Studio. All rights reserved.
+  </footer>
+
+</body>
+</html>

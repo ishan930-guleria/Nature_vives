@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking Confirmed</title>
+<!-- Google Font for aesthetic text -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?fit=crop&w=1950&q=80') no-repeat center center/cover;
+    font-family: 'Great Vibes', cursive;
+    overflow:hidden;
+  }
+
+  h1 {
+    color:white;
+    font-size:3em;
+    text-align:center;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    animation: floatText 2s ease-in-out infinite alternate;
+  }
+
+  @keyframes floatText {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-15px); }
+  }
+
+  /* Optional confetti */
+  .confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: linear-gradient(45deg, #ff0, #f0f);
+    top: -10px;
+    animation: fall 4s linear infinite;
+    opacity: 0.8;
+  }
+
+  @keyframes fall {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(100vh) rotate(360deg); }
+  }
+</style>
+</head>
+<body>
+  <h1>🎉 Congratulations! Your Booking is Confirmed 🎉</h1>
+
+  <!-- Confetti Elements -->
+  <div class="confetti" style="left:10%; animation-delay:0s;"></div>
+  <div class="confetti" style="left:30%; animation-delay:0.5s; background: #0ff;"></div>
+  <div class="confetti" style="left:50%; animation-delay:1s; background: #f00;"></div>
+  <div class="confetti" style="left:70%; animation-delay:1.2s; background: #ff0;"></div>
+  <div class="confetti" style="left:90%; animation-delay:1.5s; background: #0f0;"></div>
+</body>
+</html>

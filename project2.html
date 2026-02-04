@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project 2 - Forest Atmosphere</title>
+
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/4275/4275497.png">
+
+  <style>
+    :root{
+      --accent-1:#6C63FF;
+      --accent-2:#00C8FF;
+      --bg1:#fdfbfb;
+      --bg2:#ebedee;
+      --radius:14px;
+      --container-padding:20px;
+    }
+    body{
+      font-family: Inter, system-ui, Arial, sans-serif;
+      margin:0;
+      padding:0;
+      background: linear-gradient(135deg,var(--bg1),var(--bg2));
+      color:#0f1724;
+      line-height:1.5;
+    }
+    a{text-decoration:none; color:var(--accent-1);}
+    header{
+      background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600');
+      background-size:cover;
+      background-position:center;
+      min-height:50vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+    }
+    header h1{font-size:36px;}
+    .container{max-width:900px; margin:20px auto; padding:var(--container-padding);}
+    .gallery{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px;}
+    .gallery img{width:100%; border-radius:12px; object-fit:cover;}
+    footer{padding:20px;text-align:center; margin-top:20px;}
+    .back-link{display:inline-block; margin-top:20px; padding:10px 15px; border-radius:8px; background:linear-gradient(90deg,var(--accent-1),var(--accent-2)); color:white;}
+  </style>
+</head>
+<body>
+
+  <header style="background-image:url('https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=1600');">
+    <h1>Forest Atmosphere</h1>
+  </header>
+
+  <div class="container">
+    <h2>Overview</h2>
+    <p>Immerse yourself in the lush greenery and tranquil vibes of forests. Perfect for birdwatching, camping, and photography enthusiasts.</p>
+
+    <h2>Key Locations</h2>
+    <ul>
+      <li>Kerala – Wayanad, Periyar Wildlife Sanctuary</li>
+      <li>Meghalaya – Cherrapunjee, Mawlynnong Village</li>
+      <li>Madhya Pradesh – Kanha National Park, Bandhavgarh</li>
+    </ul>
+
+    <h2>Best Time to Visit</h2>
+    <p>October to March offers pleasant weather with clear skies and comfortable temperatures for outdoor activities.</p>
+
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWyeing5rWTGssHCewF955nV-Hzn8RT1NXmA&s" alt="Forest 1">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpuE3UUSYzsItBIlT_A44rD_wN5FYP6gQ9YQ&s" alt="Forest 2">
+      <img src="https://vietnamamazingtours.com/uploads/tra-su-cajuput-forest-6.jpg" alt="Forest 3">
+    </div>
+
+    <a href="ai.html#portfolio" class="back-link">← Back to Portfolio</a>
+  </div>
+
+  <footer>
+    &copy; 2025 NatureVibes Studio. All rights reserved.
+  </footer>
+
+</body>
+</html>
